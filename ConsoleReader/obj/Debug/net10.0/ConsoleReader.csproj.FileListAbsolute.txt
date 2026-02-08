@@ -1,0 +1,14 @@
+D:\Task\ConsoleReader\bin\Debug\net10.0\ConsoleReader.exe
+D:\Task\ConsoleReader\bin\Debug\net10.0\ConsoleReader.deps.json
+D:\Task\ConsoleReader\bin\Debug\net10.0\ConsoleReader.runtimeconfig.json
+D:\Task\ConsoleReader\bin\Debug\net10.0\ConsoleReader.dll
+D:\Task\ConsoleReader\bin\Debug\net10.0\ConsoleReader.pdb
+D:\Task\ConsoleReader\obj\Debug\net10.0\ConsoleReader.GeneratedMSBuildEditorConfig.editorconfig
+D:\Task\ConsoleReader\obj\Debug\net10.0\ConsoleReader.AssemblyInfoInputs.cache
+D:\Task\ConsoleReader\obj\Debug\net10.0\ConsoleReader.AssemblyInfo.cs
+D:\Task\ConsoleReader\obj\Debug\net10.0\ConsoleReader.csproj.CoreCompileInputs.cache
+D:\Task\ConsoleReader\obj\Debug\net10.0\ConsoleReader.dll
+D:\Task\ConsoleReader\obj\Debug\net10.0\refint\ConsoleReader.dll
+D:\Task\ConsoleReader\obj\Debug\net10.0\ConsoleReader.pdb
+D:\Task\ConsoleReader\obj\Debug\net10.0\ConsoleReader.genruntimeconfig.cache
+D:\Task\ConsoleReader\obj\Debug\net10.0\ref\ConsoleReader.dll
